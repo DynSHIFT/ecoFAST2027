@@ -11,7 +11,7 @@ body-classes: welcome
 ::: {.callout-note}
 ## Registration
 
-The tutorial (22 March) and the colloquium (23 March) have separate registrations. See
+Registration is open for the tutorial (22 March) and the colloquium (23 March). See
 [Registration](registration.qmd).
 
 This site is in progress. The programme is tentative, and details on the venue will be added.
