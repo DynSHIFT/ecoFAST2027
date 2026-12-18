@@ -7,3 +7,5 @@ title: "Practical information"
 - **Fee:** participation is free of charge.
 - **Registration:** see [Registration](registration.qmd).
 - **Contact:** [vasilis.dakos@umontpellier.fr](mailto:vasilis.dakos@umontpellier.fr)
+- **Contact:** Claire Gougat-Barbera, ISEM, (admin):
+  [claire.gougat-barbera@umontpellier.fr](mailto:claire.gougat-barbera@umontpellier.fr)
